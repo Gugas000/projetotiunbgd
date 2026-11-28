@@ -15,19 +15,19 @@ O projeto foi desenvolvido em C++ apenas com a biblioteca padrão (C++17) com o 
 
 Execução:
 Compactação:
-- huffman.exe -c <arquivo>
+- huffman.exe -c "arquivo"
 Descompactação:
-- huffman.exe -d <arquivo>
+- huffman.exe -d "arquivo"
 Gerador de arquivo:
-- gerador.exe <matr_1> <matr_2> <arquivo>   
+- gerador.exe "matr_1" "matr_2" "arquivo"   
 
 Os testes de paridade entre original e descompactado foram feitos com o comando cmd:
 
-- fc /b <arquivo_original> <arquivo_descompactado>
+- fc /b "arquivo_original" "arquivo_descompactado"
 
 A verificação de hash SHA256 foi realizada com o comando cmd:
 
-- certutil -hashfile <arquivo> SHA256
+- certutil -hashfile "arquivo" SHA256
 
 Os arquivos de testes de bordas foram gerados com Python via cmd:
 
