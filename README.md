@@ -4,4 +4,4 @@ Projeto da disciplina ENE0211 (Teoria da Informacao) - Prof. Daniel Guerreiro e 
 
 ## Integrantes
 - Gustavo de Oliveira Teixeira - Matricula: 190029218
-- Nome do Integrante 2 - Matricula: YYYYYYYY
+- Daniel Alexandro Contreira Junior - Matricula: 190026308
