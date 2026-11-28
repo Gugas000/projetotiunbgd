@@ -2,10 +2,5 @@
 *.exe
 huffman
 gerador
-*.huff
 *.out
 corpus/
-tests/*.bin
-tests/*.bmp
-tests/*.wav
-tests/*.txt
